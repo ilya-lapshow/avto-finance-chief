@@ -1,7 +1,7 @@
 {
   "id": "AS45-A7C26967BDD98F538745",
   "holder": "AutoStudio.io",
-  "edition": "AS-1.0",
+  "edition": "AS-Free-1.0",
   "product": "AutoStudio.io · Руководитель финансовой службы",
   "agent": "avto-finance-chief",
   "version": "2026.12.15.2",
@@ -10,6 +10,11 @@
   "transfer": false,
   "redistribution": false,
   "sublicensing": false,
-  "licensee": "individual-order",
-  "terms_sha256": "71d1c316bbad0a3f6aba28f8364a4a491d092321926c58e420fcd31af905cb65"
+  "licensee": "public",
+  "terms_sha256": "8ee48448257ccd9bcfa5736287823e9883196572d28152fbc4a7b42e3bb866a3",
+  "personal_use": true,
+  "business_use": true,
+  "fee_required": false,
+  "attribution": true,
+  "resale": false
 }
